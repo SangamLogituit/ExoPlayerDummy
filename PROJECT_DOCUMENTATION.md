@@ -789,5 +789,3 @@ The app demonstrates the same architectural patterns used by Netflix, Disney+, Y
 > **Key caveat**: Google IMA ad integration is partial (ad tags are configured on `MediaItem` but `ImaAdsLoader` is not explicitly set up), and offline downloads are educational comments only. All other features are fully functional.
 
 ---
-
-*Generated from source code analysis on May 14, 2026. All file references are relative to `app/src/main/java/com/example/exoplayerdummy/`.*
